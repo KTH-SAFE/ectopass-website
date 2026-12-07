@@ -13,11 +13,14 @@ menu:
     - name: Documentation
       pageRef: /docs
       weight: 1
-    - name: Benchmarks
-      pageRef: /benchmarks
+    - name: Showcase
+      pageRef: /showcase
       weight: 2
-    - name: Pricing
-      pageRef: /pricing
+      params:
+        type: link
+        icon: collection
+    - name: Licensing
+      pageRef: /licensing
       weight: 3
     - name: Search
       weight: 4
@@ -33,11 +36,9 @@ params:
       width: 90
       height: 90
     width: wide
+  imageZoom:
+    enable: true
 
-  banner:
-    key: announcement-001
-    message: |
-      ⚠️ Website under construction! We are finalizing different aspects of this project. Bear with us!
   # Display the last modification date
   displayUpdatedDate: true
   dateFormat: "January 2, 2006"

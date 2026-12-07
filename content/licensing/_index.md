@@ -1,7 +1,7 @@
 ---
 date: '2026-10-29T10:31:30+01:00'
 draft: false
-title: 'Pricing'
+title: 'Licensing'
 ---
 
 We offer two types of licenses.
